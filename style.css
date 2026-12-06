@@ -1,0 +1,385 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --ink: #17243a;
+    --muted: #5f6d7d;
+    --paper: #f7f7f2;
+    --white: #ffffff;
+    --teal: #1d887f;
+    --line: #dce5e2;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+#main-header {
+    position: relative;
+    overflow: hidden;
+    min-height: 440px;
+    padding: 76px 10% 68px;
+    background: #14263d;
+    color: #ffffff;
+}
+
+.eyebrow,
+.section-label {
+    margin: 0 0 12px;
+    color: #85d8ca;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+h1 {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font-size: 2.5rem;
+    line-height: 1.08;
+    text-transform: uppercase;
+    letter-spacing: 0.045em;
+}
+
+.tagline {
+    position: relative;
+    z-index: 1;
+    max-width: 520px;
+    margin: 20px 0 26px;
+    color: #d2e0e7;
+    font-size: 1.1rem;
+}
+
+.hero-actions {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0.8em 1.25em;
+    border: 0;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    background: #f2a56e;
+    color: #17243a;
+}
+
+.button-primary {
+    background: #7bd1bd;
+    color: #14263d;
+}
+
+.button-secondary {
+    border: 1px solid #93aab5;
+    background: transparent;
+    color: #ffffff;
+}
+
+.header-orbit {
+    position: absolute;
+    display: block;
+    border: 1px solid rgba(123, 209, 189, 0.2);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.orbit-one {
+    top: -170px;
+    right: 5%;
+    width: 470px;
+    height: 470px;
+}
+
+.orbit-two {
+    top: -105px;
+    right: 12%;
+    width: 340px;
+    height: 340px;
+}
+
+.page-content {
+    width: 80%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.intro-section {
+    max-width: 800px;
+    padding: 64px 0 52px;
+}
+
+h2 {
+    margin: 0 0 20px;
+    color: rgb(31, 68, 92);
+    font-size: 1.8rem;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: #73c6b4;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 8px;
+}
+
+.about-copy {
+    max-width: 740px;
+    margin: 0 0 15px;
+    color: #3f4f60;
+    font-size: 1.08rem;
+}
+
+.about-copy i {
+    display: inline-block;
+    margin-left: 7px;
+    color: #25796f;
+}
+
+.practice-note {
+    margin: 18px 0 0;
+    padding-left: 15px;
+    border-left: 3px solid #e49b67;
+    color: #687584;
+    font-size: 0.95rem;
+}
+
+.events-section {
+    padding: 16px 0 66px;
+}
+
+.section-heading-row {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 22px;
+}
+
+.section-heading-row h2,
+.contact-section h2 {
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.section-aside {
+    margin: 0 0 3px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.event-card {
+    position: relative;
+    min-height: 260px;
+    margin: 15px;
+    padding: 20px;
+    overflow: hidden;
+    border: 2px solid var(--line);
+    border-radius: 16px;
+    background: var(--white);
+    box-shadow: 0 10px 26px rgba(23, 36, 58, 0.05);
+}
+
+.card-code {
+    border-top-color: #d16a3d;
+}
+
+.card-rocket {
+    border-top-color: #298c9a;
+}
+
+.card-math {
+    border-top-color: #8e78b7;
+}
+
+.card-number {
+    position: absolute;
+    top: 16px;
+    right: 17px;
+    color: #91a0ab;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.event-symbol {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 16px;
+    place-items: center;
+    border-radius: 13px;
+    background: #eef7f4;
+    color: #26796e;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+h3 {
+    margin: 0 0 9px;
+    color: hsl(174, 62%, 27%);
+    font-size: 1.2rem;
+    line-height: 1.35;
+}
+
+.event-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+.event-card .team-size {
+    margin-top: 17px;
+    color: #324458;
+    font-size: 0.82rem;
+}
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 34px;
+    margin-bottom: 64px;
+    padding: 30px 34px;
+    border-radius: 18px;
+    background: #e8f0ed;
+}
+
+.contact-copy p:last-child {
+    margin: 20px 0 0;
+    color: var(--muted);
+}
+
+.contact-list {
+    display: grid;
+    gap: 9px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-height: 42px;
+    padding: 7px 12px;
+    border-left: 3px solid #64b7a7;
+    color: #33475b;
+}
+
+.contact-list i {
+    width: 18px;
+    color: #247b70;
+    text-align: center;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 10%;
+    border-top: 1px solid #dfe6e2;
+    color: #667382;
+}
+
+footer p {
+    margin: 0;
+}
+
+.back-to-top {
+    color: #26796e;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-to-top:hover {
+    color: #d16a3d;
+}
+
+@media (max-width: 850px) {
+    #main-header {
+        min-height: 400px;
+        padding-right: 8%;
+        padding-left: 8%;
+    }
+
+    .page-content {
+        width: 84%;
+    }
+
+    .event-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .event-card {
+        min-height: 0;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 540px) {
+    #main-header {
+        min-height: 380px;
+        padding-top: 58px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    .page-content {
+        width: 88%;
+    }
+
+    .section-heading-row {
+        display: block;
+    }
+
+    .section-aside {
+        margin-top: 18px;
+    }
+
+    .contact-section {
+        padding: 25px 20px;
+    }
+
+    footer {
+        align-items: flex-start;
+        flex-direction: column;
+        padding-right: 6%;
+        padding-left: 6%;
+    }
+}
